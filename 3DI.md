@@ -14,7 +14,7 @@ Each data record is detailed below
 
 - [ROOT](#)
   - [INFO](#)
-  - [GHDR](#)
+  - [GHDR](https://github.com/taylorfinnell/opennova/wiki/GHDR)
   - [USRP](#)
   - [CTRL](#)
   - [MTRL](#)
