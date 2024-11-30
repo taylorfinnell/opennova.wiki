@@ -6,7 +6,7 @@ At its core, the .3di file format is essentially a serialized scenegraph.
 
 ## Data structure
 
-<accessing the nodes below>
+TODO accessing the nodes below
 
 ## Data Records
 
