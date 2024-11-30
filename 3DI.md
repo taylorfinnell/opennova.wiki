@@ -30,7 +30,7 @@ Each data record is detailed below
   - [RDTA](#)
     - [RLOD](#)
       - [RMDL](https://github.com/taylorfinnell/opennova/wiki/RMDL)
-      - [VERT](#)
+      - [VERT](https://github.com/taylorfinnell/opennova/wiki/VERT)
       - [INDX](https://github.com/taylorfinnell/opennova/wiki/INDX)
       - [STRP](#)
       - [ROBJ](#)
