@@ -10,3 +10,6 @@ This wiki hosts the documentation of the various NovaLogic file formats.
 - Terrain
   - [CPT (Terrain Polygon data)](foo)
   - [TRN (Terrain Definition)](foo)
+- [SCR (Script File)](foo)
+- [BMS (Binary Mission File)](foo)
+- [PFF (Pack File)](foo)
