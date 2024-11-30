@@ -32,7 +32,7 @@ Each data record is detailed below
       - [RMDL](https://github.com/taylorfinnell/opennova/wiki/RMDL)
       - [VERT](https://github.com/taylorfinnell/opennova/wiki/VERT)
       - [INDX](https://github.com/taylorfinnell/opennova/wiki/INDX)
-      - [STRP](#)
+      - [STRP](https://github.com/taylorfinnell/opennova/wiki/STRP)
       - [ROBJ](#)
       - [PANM](#)
   - [OCCL](#)
