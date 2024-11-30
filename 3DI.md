@@ -4,10 +4,13 @@ Novalogic's .3di format contains all information for both rendering a model and 
 
 At its core, the .3di file format is essentially a serialized scenegraph. 
 
+## Data structure
+
+<accessing the nodes below>
 
 ## Data Records
 
-The .3di file is made up of the following nodes. 
+Each data record is detailed below
 
 - [ROOT](#)
   - [INFO](#)
