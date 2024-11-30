@@ -7,59 +7,36 @@ At its core, the .3di file format is essentially a serialized scenegraph.
 
 ## Data Records
 
-The .3di file is made up of the following nodes. You can see these nodes clearly in a hex editor.
+The .3di file is made up of the following nodes. 
 
-```
-ROOT
-	INFO
-	GHDR
-	USRP
-	CTRL
-	MTRL
-	CDTA
-		CMDL
-		CVRT
-		CNRM
-		CFAC
-		BPLN
-		BVOL
-		COBJ
-		CXLT
-	RDTA
-		RLOD
-			RMDL
-			VERT
-			INDX
-			STRP
-			ROBJ
-			PANM
-		RLOD
-			RMDL
-			VERT
-			INDX
-			STRP
-			ROBJ
-			PANM
-		RLOD
-			RMDL
-			VERT
-			INDX
-			STRP
-			ROBJ
-			PANM
-		RLOD
-			RMDL
-			VERT
-			INDX
-			STRP
-			ROBJ
-			PANM
-	OCCL
-		OVRT
-		OPLN
-		OFAC
-		OOBJ
-	LGHT
-	MTRX
-```
+- [ROOT](#)
+  - [INFO](#)
+  - [GHDR](#)
+  - [USRP](#)
+  - [CTRL](#)
+  - [MTRL](#)
+  - [CDTA](#)
+    - [CMDL](#)
+    - [CVRT](#)
+    - [CNRM](#)
+    - [CFAC](#)
+    - [BPLN](#)
+    - [BVOL](#)
+    - [COBJ](#)
+    - [CXLT](#)
+  - [RDTA](#)
+    - [RLOD](#)
+      - [RMDL](#)
+      - [VERT](#)
+      - [INDX](#)
+      - [STRP](#)
+      - [ROBJ](#)
+      - [PANM](#)
+  - [OCCL](#)
+    - [OVRT](#)
+    - [OPLN](#)
+    - [OFAC](#)
+    - [OOBJ](#)
+  - [LGHT](#)
+  - [MTRX](#)
 
