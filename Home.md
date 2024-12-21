@@ -16,3 +16,4 @@ Note that generally the information here is for JO/DFX games. Though conceptuall
 - [BMS (Binary Mission File)](BMS)
     - [TIL (Tiling)](TIL)
 - [PFF (Pack File)](PFF)
+- [BFC (Compressed Files)](BFC)
