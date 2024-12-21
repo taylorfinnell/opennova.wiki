@@ -13,7 +13,8 @@ Note that generally the information here is for JO/DFX games. Though conceptuall
   - [CPT (Terrain Polygon data)](CPT)
   - [TRN (Terrain Definition)](TRN)
 - [SCR (Script File)](SCR)
-- [BMS (Binary Mission File)](BMS)
-    - [TIL (Tiling)](TIL)
+- Missions
+   - [BMS (Binary Mission File)](BMS)
+   - [TIL (Tiling)](TIL)
 - [PFF (Pack File)](PFF)
 - [BFC (Compressed Files)](BFC)
